@@ -179,7 +179,7 @@ a.area{text-decoration:none;color:inherit}
 .videos{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 24px}
 .videos figure figcaption{margin-top:14px;font-weight:600;color:#fff}
 .videos figure figcaption small{display:block;font-weight:400;color:rgba(255,255,255,.65);font-size:.9rem;margin-top:2px}
-.videos .video-frame video{aspect-ratio:3/4;object-fit:contain}
+.videos .video-frame video{aspect-ratio:1/1;object-fit:contain;background:#050d24}
 
 /* ---------- GALERÍA ---------- */
 .gallery{columns:3 280px;column-gap:20px}
