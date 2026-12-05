@@ -329,3 +329,6 @@ a.contact-item:hover b{color:var(--blue)}
   .lb .prev,.lb .next{top:auto;bottom:70px}
   .lb p{left:20px;right:20px}
 }
+
+/* Correos largos: que no desborden en pantallas angostas */
+.footer a,.contact-item b{overflow-wrap:anywhere}
